@@ -90,7 +90,7 @@ TypeScript、Python、Go、数据库与部署能力，作为这些 Agent 系统�
 最近 3 个月，数据来自 GitHub 贡献图。
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E8%B4%A1%E7%8C%AE%E6%95%B0-3.2k-8250DF?style=for-the-badge&logo=github&logoColor=white" alt="3.2k 贡献数" />
+  <img src="https://img.shields.io/badge/%E8%B4%A1%E7%8C%AE%E6%95%B0-3.1k-8250DF?style=for-the-badge&logo=github&logoColor=white" alt="3.1k 贡献数" />
   <img src="https://img.shields.io/badge/%E6%8F%90%E4%BA%A4%E6%95%B0-2.8k-8250DF?style=for-the-badge&logo=git&logoColor=white" alt="2.8k 提交数" />
   <img src="https://img.shields.io/badge/%E6%B6%89%E5%8F%8A%E4%BB%93%E5%BA%93-17-8250DF?style=for-the-badge&logo=box&logoColor=white" alt="17 涉及仓库" />
 </p>
